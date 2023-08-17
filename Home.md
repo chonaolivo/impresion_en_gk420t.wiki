@@ -19,4 +19,5 @@ y por ultimo un botón Guardar, que permite cerrar el Dialog y guardar los cambi
 
 6.Seleccionador de cantidad:
 
-![imagen](https://github.com/chonaolivo/impresion_en_gk420t/assets/103777214/25ebb0f0-69ed-4e3c-9376-30c6a44b29de)
+![CANTIDAD](https://github.com/chonaolivo/impresion_en_gk420t/assets/103777214/c60036b1-941b-4bd0-9b81-3fbc3b2df285)
+
